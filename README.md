@@ -28,3 +28,31 @@ The bovine rumen metagenomic sequencing data (RUM1) were obtained from the study
 Stewart, R.D., Auffret, M.D., Warr, A., Walker, A.W., Roehe, R., and Watson, M. 2019. Compendium of 4,941 rumen metagenome-assembled genomes for rumen microbiome biology and enzyme discovery. Nature Biotechnology, 37(8), 953–961.
 
 https://doi.org/10.1038/s41587-019-0202-3
+## Original Bioinformatics Pipeline
+
+The following scripts were used to process bovine rumen
+metagenomic sequencing data, recover metagenome-assembled
+genomes (MAGs), and characterize their functional and
+taxonomic properties.
+
+| Step | Script | Description |
+|---|---|---|
+| 1 | `test1.sbatch` | Tested the SLURM environment and job submission. |
+| 2 | `fastqc.sbatch.` | Assessed the quality of raw paired-end sequencing reads using FastQC. |
+| 3 | `assembly.sbatch` | Assembled metagenomic sequencing reads into contigs using SPAdes and MEGAHIT. |
+| 4 | `assembly1.sbatch` | Performed metagenomic assembly using SPAdes. |
+| 5 | `quast1.sbatch` | Evaluated assembly quality, including contig lengths, N50, and total assembly size. |
+| 6 | `mapping1.sbatch` | Mapped sequencing reads to assembled contigs using Bowtie2 and generated sorted and indexed BAM files using SAMtools. |
+| 7 | `binning1.sbatch` | Recovered MAGs using MetaBAT2, CONCOCT, MaxBin2, and SemiBin2, followed by bin consolidation using DAS Tool. |
+| 8 | `checkm2_1.sbatch` | Estimated MAG completeness and contamination using CheckM2. |
+| 9 | `taxa1.sbatch` | Calculated genome relative abundance using CoverM and assigned taxonomy using GTDB-Tk. |
+| 10 | `gtotree1.sbatch` | Constructed a phylogenetic tree using GToTree to investigate evolutionary relationships. |
+| 11 | `pangenome.sbatch` | Performed comparative pangenomic analysis using Anvi'o. |
+| 12 | `func_anno1.sbatch` | Generated initial functional annotations and metabolic pathway predictions for SemiBin166 using Anvi'o 9. |
+
+The final independent research analysis was subsequently
+performed using the scripts located in the Final project folder.
+
+These scripts were designed for a SLURM-based computing
+environment. Input paths, output directories, and database
+locations must be adjusted before rerunning the pipeline.
