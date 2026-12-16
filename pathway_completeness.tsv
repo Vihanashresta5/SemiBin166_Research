@@ -1,9 +1,0 @@
-KEGG_Module	Pathway	Completeness_Percent
-M00001	Glycolysis (Embden-Meyerhof pathway), glucose => pyruvate	88.89
-M00002	Glycolysis, core module involving three-carbon compounds	80.00
-M00003	Gluconeogenesis, oxaloacetate => fructose-6P	85.71
-M00307	Pyruvate oxidation, pyruvate => acetyl-CoA	100.00
-M00009	Citrate cycle (TCA cycle, Krebs cycle)	25.00
-M00004	Pentose phosphate pathway (Pentose phosphate cycle)	50.00
-M00007	Pentose phosphate pathway, non-oxidative phase, fructose 6P => ribose 5P	75.00
-M00579	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate	50.00
