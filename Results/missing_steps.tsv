@@ -1,0 +1,4 @@
+module	genome_name	stepwise_module_completeness	stepwise_module_is_complete	step_id	step	step_completeness
+M00001	SemiBin166	0.8888888888888888	True	8	(K00873,K12406)	0
+M00002	SemiBin166	0.8	True	4	(K00873,K12406)	0
+M00579	SemiBin166	0.5	False	0	(K00625,K13788,K15024)	0
