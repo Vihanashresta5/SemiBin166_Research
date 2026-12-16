@@ -1,0 +1,6 @@
+gene_callers_id	source	accession	function	e_value
+551	KOfam	K24012	acetate---CoA ligase (ADP-forming) [EC:6.2.1.13]	1.1e-186
+752	KOfam	K03737	pyruvate-ferredoxin/flavodoxin oxidoreductase [EC:1.2.7.1 1.2.7.-]	0
+1026	KOfam	K03737	pyruvate-ferredoxin/flavodoxin oxidoreductase [EC:1.2.7.1 1.2.7.-]	2.9e-118
+1106	KOfam	K00925	acetate kinase [EC:2.7.2.1]	8.7e-178
+2083	KOfam	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0
