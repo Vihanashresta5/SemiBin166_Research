@@ -1,0 +1,51 @@
+gene_callers_id	source	accession	function	e_value
+551	COG24_FUNCTION	COG1042	Acyl-CoA synthetase (NDP forming) (PatZN) (PDB:4YAK) (PUBMED:26251518)	2.24e-307
+551	COG24_CATEGORY	C	Energy production and conversion	0
+551	KOfam	K24012	acetate---CoA ligase (ADP-forming) [EC:6.2.1.13]	1.1e-186
+551	KEGG_BRITE	ko00001!!!ko00001!!!ko00001!!!ko01000!!!ko01004	KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00010 Glycolysis / Gluconeogenesis [PATH:ko00010]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00620 Pyruvate metabolism [PATH:ko00620]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00640 Propanoate metabolism [PATH:ko00640]!!!Enzymes>>>6. Ligases>>>6.2  Forming carbon-sulfur bonds>>>6.2.1  Acid-thiol ligases>>>6.2.1.13  acetate---CoA ligase (ADP-forming)!!!Lipid biosynthesis proteins>>>Acyl-CoA ligase>>>Short/medium chain acyl-CoA ligase	0.0
+551	Pfam	PF13549.12	ATP-grasp domain	4.9e-49
+551	Pfam	PF02629.26	CoA binding domain	3.8e-11
+551	Pfam	PF13380.13	CoA binding domain	3.6e-20
+551	Pfam	PF13607.12	Succinyl-CoA ligase like flavodoxin domain	2.6e-34
+752	COG24_FUNCTION	COG0674!!!COG1013!!!COG1014!!!COG1144	Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, alpha subunit (PorA) (PDB:5C4I)!!!Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, beta subunit (PorB) (PDB:1B0P)!!!Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, gamma subunit (PorC) (PDB:2RAA)!!!Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, delta subunit (PorD) (PDB:5C4I)	0
+752	COG24_CATEGORY	C!!!C!!!C!!!C	Energy production and conversion!!!Energy production and conversion!!!Energy production and conversion!!!Energy production and conversion	0
+752	COG24_PATHWAY	COG0674!!!COG1013!!!COG1014!!!COG1144	Pyruvate oxidation!!!Pyruvate oxidation!!!Pyruvate oxidation!!!Pyruvate oxidation	0
+752	KOfam	K03737	pyruvate-ferredoxin/flavodoxin oxidoreductase [EC:1.2.7.1 1.2.7.-]	0
+752	KEGG_Module	M00307!!!M00173!!!M00614	Pyruvate oxidation, pyruvate => acetyl-CoA!!!Reductive citrate cycle (Arnon-Buchanan cycle)!!!Anoxygenic photosynthesis in green sulfur bacteria	0.0
+752	KEGG_Class	M00307!!!M00173!!!M00614	Pathway modules; Carbohydrate metabolism; Central carbohydrate metabolism!!!Pathway modules; Energy metabolism; Carbon fixation!!!Signature modules; Module set; Metabolic capacity	0.0
+752	KEGG_BRITE	ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko01000	KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00010 Glycolysis / Gluconeogenesis [PATH:ko00010]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00020 Citrate cycle (TCA cycle) [PATH:ko00020]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00620 Pyruvate metabolism [PATH:ko00620]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00650 Butanoate metabolism [PATH:ko00650]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09102 Energy metabolism>>>00720 Other carbon fixation pathways [PATH:ko00720]!!!Enzymes>>>1. Oxidoreductases>>>1.2  Acting on the aldehyde or oxo group of donors>>>1.2.7  With an iron-sulfur protein as acceptor>>>1.2.7.1  pyruvate synthase	0.0
+752	Pfam	PF10371.15	Domain of unknown function	1.6e-22
+752	Pfam	PF00037.33	4Fe-4S binding domain	1.5e-09
+752	Pfam	PF13484.12	4Fe-4S double cluster binding domain	4.5e-08
+752	Pfam	PF12797.13	4Fe-4S binding domain	6.1e-07
+752	Pfam	PF12837.13	4Fe-4S binding domain	9.7e-10
+752	Pfam	PF12838.13	4Fe-4S dicluster domain	1.2e-08
+752	Pfam	PF13183.12	4Fe-4S dicluster domain	3.9e-07
+752	Pfam	PF17147.10	Pyruvate:ferredoxin oxidoreductase core domain II	1.8e-15
+752	Pfam	PF01558.26	Pyruvate ferredoxin/flavodoxin oxidoreductase	1.3e-35
+752	Pfam	PF01855.25	Pyruvate flavodoxin/ferredoxin oxidoreductase, thiamine diP-bdg	1.6e-79
+1026	COG24_FUNCTION	COG0674!!!COG1013!!!COG1014!!!COG1143	Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, alpha subunit (PorA) (PDB:5C4I)!!!Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, beta subunit (PorB) (PDB:1B0P)!!!Pyruvate:ferredoxin oxidoreductase or related 2-oxoacid:ferredoxin oxidoreductase, gamma subunit (PorC) (PDB:2RAA)!!!Formate hydrogenlyase subunit 6/NADH:ubiquinone oxidoreductase 23 kD subunit (chain I) (NuoI)	9.1e-143
+1026	COG24_CATEGORY	C!!!C!!!C!!!C	Energy production and conversion!!!Energy production and conversion!!!Energy production and conversion!!!Energy production and conversion	0
+1026	COG24_PATHWAY	COG0674!!!COG1013!!!COG1014!!!COG1143	Pyruvate oxidation!!!Pyruvate oxidation!!!Pyruvate oxidation!!!NADH dehydrogenase	9.1e-143
+1026	KOfam	K03737	pyruvate-ferredoxin/flavodoxin oxidoreductase [EC:1.2.7.1 1.2.7.-]	2.9e-118
+1026	KEGG_Module	M00307!!!M00173!!!M00614	Pyruvate oxidation, pyruvate => acetyl-CoA!!!Reductive citrate cycle (Arnon-Buchanan cycle)!!!Anoxygenic photosynthesis in green sulfur bacteria	0.0
+1026	KEGG_Class	M00307!!!M00173!!!M00614	Pathway modules; Carbohydrate metabolism; Central carbohydrate metabolism!!!Pathway modules; Energy metabolism; Carbon fixation!!!Signature modules; Module set; Metabolic capacity	0.0
+1026	KEGG_BRITE	ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko01000	KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00010 Glycolysis / Gluconeogenesis [PATH:ko00010]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00020 Citrate cycle (TCA cycle) [PATH:ko00020]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00620 Pyruvate metabolism [PATH:ko00620]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00650 Butanoate metabolism [PATH:ko00650]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09102 Energy metabolism>>>00720 Other carbon fixation pathways [PATH:ko00720]!!!Enzymes>>>1. Oxidoreductases>>>1.2  Acting on the aldehyde or oxo group of donors>>>1.2.7  With an iron-sulfur protein as acceptor>>>1.2.7.1  pyruvate synthase	0.0
+1026	Pfam	PF02775.27	Thiamine pyrophosphate enzyme, C-terminal TPP binding domain	3.6e-12
+1106	COG24_FUNCTION	COG0282	Acetate kinase (AckA) (PDB:3SK3)	3.58e-148
+1106	COG24_CATEGORY	C	Energy production and conversion	0
+1106	KOfam	K00925	acetate kinase [EC:2.7.2.1]	8.7e-178
+1106	KEGG_Module	M00579!!!M00357!!!M00617!!!M00618	Phosphate acetyltransferase-acetate kinase pathway, acetyl-CoA => acetate!!!Methanogenesis, acetate => methane!!!Methanogen!!!Acetogen	0.0
+1106	KEGG_Class	M00579!!!M00357!!!M00617!!!M00618	Pathway modules; Energy metabolism; Carbon fixation!!!Pathway modules; Energy metabolism; Methane metabolism!!!Signature modules; Module set; Metabolic capacity!!!Signature modules; Module set; Metabolic capacity	0.0
+1106	KEGG_BRITE	ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko01000	KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00620 Pyruvate metabolism [PATH:ko00620]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00640 Propanoate metabolism [PATH:ko00640]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09102 Energy metabolism>>>00720 Other carbon fixation pathways [PATH:ko00720]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09102 Energy metabolism>>>00680 Methane metabolism [PATH:ko00680]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09106 Metabolism of other amino acids>>>00430 Taurine and hypotaurine metabolism [PATH:ko00430]!!!Enzymes>>>2. Transferases>>>2.7  Transferring phosphorus-containing groups>>>2.7.2  Phosphotransferases with a carboxy group as acceptor>>>2.7.2.1  acetate kinase	0.0
+1106	Pfam	PF00871.24	Acetokinase family	5.4e-145
+2083	COG24_FUNCTION	COG0574	Phosphoenolpyruvate synthase/pyruvate phosphate dikinase (PpsA) (PDB:5HV6)	0
+2083	COG24_CATEGORY	G	Carbohydrate transport and metabolism	0
+2083	COG24_PATHWAY	COG0574	Gluconeogenesis	0
+2083	KOfam	K01006	pyruvate, orthophosphate dikinase [EC:2.7.9.1]	0
+2083	KEGG_Module	M00169!!!M00172!!!M00171!!!M00173!!!M00614	CAM (Crassulacean acid metabolism), light!!!C4-dicarboxylic acid cycle, NADP - malic enzyme type!!!C4-dicarboxylic acid cycle, NAD - malic enzyme type!!!Reductive citrate cycle (Arnon-Buchanan cycle)!!!Anoxygenic photosynthesis in green sulfur bacteria	0.0
+2083	KEGG_Class	M00169!!!M00172!!!M00171!!!M00173!!!M00614	Pathway modules; Energy metabolism; Carbon fixation!!!Pathway modules; Energy metabolism; Carbon fixation!!!Pathway modules; Energy metabolism; Carbon fixation!!!Pathway modules; Energy metabolism; Carbon fixation!!!Signature modules; Module set; Metabolic capacity	0.0
+2083	KEGG_BRITE	ko00001!!!ko00001!!!ko00001!!!ko00001!!!ko01000	KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00010 Glycolysis / Gluconeogenesis [PATH:ko00010]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09101 Carbohydrate metabolism>>>00620 Pyruvate metabolism [PATH:ko00620]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09102 Energy metabolism>>>00710 Carbon fixation by Calvin cycle [PATH:ko00710]!!!KEGG Orthology (KO)>>>09100 Metabolism>>>09102 Energy metabolism>>>00720 Other carbon fixation pathways [PATH:ko00720]!!!Enzymes>>>2. Transferases>>>2.7  Transferring phosphorus-containing groups>>>2.7.9  Phosphotransferases with paired acceptors>>>2.7.9.1  pyruvate, phosphate dikinase	0.0
+2083	Pfam	PF00391.30	PEP-utilising enzyme, mobile domain	8.7e-23
+2083	Pfam	PF02896.25	PEP-utilising enzyme, PEP-binding domain	1.2e-77
+2083	Pfam	PF01326.25	Pyruvate phosphate dikinase, AMP/ATP-binding domain	2.5e-47
